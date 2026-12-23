@@ -373,28 +373,34 @@
             <div class="field-row">
               <label>
                 <span data-i18n="frm_name">Nombre completo</span>
-                <input type="text" id="fName" required placeholder="Ej. Carolina Mendoza" />
+                <input type="text" id="fName" required placeholder="Nombre" data-i18n-placeholder="ph_name" />
               </label>
               <label>
                 <span data-i18n="frm_org">Organización / Empresa</span>
-                <input type="text" id="fOrg" placeholder="Ej. Consultora / Universidad" />
+                <input type="text" id="fOrg" placeholder="Empresa" data-i18n-placeholder="ph_org" />
+              </label>
+            </div>
+
+            <div class="field-row">
+              <label>
+                <span data-i18n="frm_phone">Teléfono (opcional)</span>
+                <input type="tel" id="fPhone" placeholder="Teléfono" data-i18n-placeholder="ph_phone" />
+              </label>
+              <label>
+                <span data-i18n="frm_service">Línea de servicio</span>
+                <select id="serviceSelect">
+                  <option value="Modelación Hidráulica (HEC-RAS 1D/2D)" data-i18n="opt_1">01 — Modelación Hidráulica (HEC-RAS 1D/2D)</option>
+                  <option value="Estudios Hidrológicos (HEC-HMS / IDF)" data-i18n="opt_2">02 — Estudios Hidrológicos (HEC-HMS / IDF)</option>
+                  <option value="Cartografía Técnica y SIG (QGIS)" data-i18n="opt_3">03 — Cartografía Técnica y SIG (QGIS)</option>
+                  <option value="Hidroinformática y Analítica en Python" data-i18n="opt_4">04 — Hidroinformática y Analítica en Python</option>
+                  <option value="Hidrosedimentología, Consultoría y Redacción Técnica" data-i18n="opt_5">05 — Hidrosedimentología, Consultoría y Redacción Técnica</option>
+                </select>
               </label>
             </div>
 
             <label>
-              <span data-i18n="frm_service">Línea de servicio</span>
-              <select id="serviceSelect">
-                <option value="Modelación Hidráulica (HEC-RAS 1D/2D)" data-i18n="opt_1">01 — Modelación Hidráulica (HEC-RAS 1D/2D)</option>
-                <option value="Estudios Hidrológicos (HEC-HMS / IDF)" data-i18n="opt_2">02 — Estudios Hidrológicos (HEC-HMS / IDF)</option>
-                <option value="Cartografía Técnica y SIG (QGIS)" data-i18n="opt_3">03 — Cartografía Técnica y SIG (QGIS)</option>
-                <option value="Hidroinformática y Analítica en Python" data-i18n="opt_4">04 — Hidroinformática y Analítica en Python</option>
-                <option value="Hidrosedimentología, Consultoría y Redacción Técnica" data-i18n="opt_5">05 — Hidrosedimentología, Consultoría y Redacción Técnica</option>
-              </select>
-            </label>
-
-            <label>
               <span data-i18n="frm_msg">Descripción del proyecto o requerimiento</span>
-              <textarea id="fMsg" rows="4" required placeholder="Ubicación del área de estudio, datos disponibles y entregables esperados..."></textarea>
+              <textarea id="fMsg" rows="4" required placeholder="Ubicación, datos disponibles y entregables esperados..." data-i18n-placeholder="ph_msg"></textarea>
             </label>
 
             <button type="submit" class="btn btn-primary btn-full" data-i18n="frm_submit">Enviar Solicitud por Correo →</button>

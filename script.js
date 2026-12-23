@@ -86,7 +86,12 @@
       frm_sub: "Complete los campos para generar el correo estructurado con su requerimiento.",
       frm_name: "Nombre completo",
       frm_org: "Organización / Empresa",
+      frm_phone: "Teléfono (opcional)",
       frm_service: "Línea de servicio",
+      ph_name: "Nombre",
+      ph_org: "Empresa",
+      ph_phone: "Teléfono",
+      ph_msg: "Ubicación, datos disponibles y entregables esperados...",
       opt_1: "01 — Modelación Hidráulica (HEC-RAS 1D/2D)",
       opt_2: "02 — Estudios Hidrológicos (HEC-HMS / IDF)",
       opt_3: "03 — Cartografía Técnica y SIG (QGIS)",
@@ -182,7 +187,12 @@
       frm_sub: "Complete the fields below to generate a structured email with your inquiry.",
       frm_name: "Full name",
       frm_org: "Organization / Company",
+      frm_phone: "Phone (optional)",
       frm_service: "Service line",
+      ph_name: "Name",
+      ph_org: "Company",
+      ph_phone: "Phone",
+      ph_msg: "Study area, available data, and expected deliverables...",
       opt_1: "01 — Hydraulic Modeling (HEC-RAS 1D/2D)",
       opt_2: "02 — Hydrological Studies (HEC-HMS / IDF)",
       opt_3: "03 — Technical Cartography & GIS (QGIS)",
@@ -208,6 +218,10 @@
     document.querySelectorAll("[data-i18n-html]").forEach((el) => {
       const key = el.getAttribute("data-i18n-html");
       if (I18N[currentLang][key]) el.innerHTML = I18N[currentLang][key];
+    });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-placeholder");
+      if (I18N[currentLang][key]) el.placeholder = I18N[currentLang][key];
     });
     document.querySelectorAll(".lang-pill").forEach((pill) => {
       pill.classList.toggle("active", pill.dataset.lang === currentLang);
@@ -322,11 +336,13 @@
     e.preventDefault();
     const name = document.getElementById("fName").value.trim();
     const org = document.getElementById("fOrg").value.trim() || "N/A";
+    const phone = document.getElementById("fPhone")?.value.trim();
     const service = serviceSelect.value;
     const msg = document.getElementById("fMsg").value.trim();
 
     const subject = `[YUMA Consulta] ${service} — ${name}`;
-    lastSummary = `Nombre / Name: ${name}\nOrganización: ${org}\nServicio: ${service}\n\nRequerimiento:\n${msg}`;
+    const phoneLine = phone ? `\nTeléfono / Phone: ${phone}` : "";
+    lastSummary = `Nombre / Name: ${name}\nOrganización / Company: ${org}${phoneLine}\nServicio: ${service}\n\nRequerimiento:\n${msg}`;
 
     feedbackText.textContent =
       currentLang === "en"
