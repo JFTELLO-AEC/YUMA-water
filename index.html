@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YUMA by Juan Tello — Ingeniería en Recursos Hídricos, Modelación y Datos</title>
+  <meta name="description" content="YUMA by Juan Tello — Ingeniero Civil, Especialista en Recursos Hídricos. Modelación hidráulica e hidrológica (HEC-RAS, HEC-HMS), cartografía SIG, hidroinformática en Python y consultoría técnica." />
+  <link rel="icon" type="image/png" href="assets/yuma-favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Light Topographic River-Delta Backdrop -->
+  <div class="topo-backdrop" aria-hidden="true"></div>
+
+  <!-- Executive Corporate Navbar -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="YUMA by Juan Tello">
+        <img src="assets/yuma-logo-light.png" alt="YUMA Water &amp; Data" class="brand-logo" />
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-by">by Juan Tello</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#servicios" data-i18n="nav_services">Servicios</a>
+        <a href="#metodologia" data-i18n="nav_method">Metodología</a>
+        <a href="#casos" data-i18n="nav_cases">Casos de Estudio</a>
+        <a href="#especialista" data-i18n="nav_specialist">Especialista</a>
+        <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Cambiar idioma">
+          <span class="lang-pill active" data-lang="es">ES</span>
+          <span class="lang-pill" data-lang="en">EN</span>
+        </button>
+        <a href="#contacto" class="btn btn-primary btn-sm" data-i18n="nav_cta">Solicitar Propuesta</a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="dot"></span>
+              <span data-i18n="hero_eyebrow">YUMA BY JUAN TELLO • RECURSOS HÍDRICOS &amp; DATOS</span>
+            </div>
+            <h1 data-i18n-html="hero_title">
+              Ingeniería hídrica, <span class="accent-text">modelación numérica</span> y analítica geoespacial.
+            </h1>
+            <p class="hero-lead" data-i18n="hero_lead">
+              Juan Tello — Ingeniero Civil, Especialista en Recursos Hídricos. Soluciones técnicas reproducibles en hidrología, hidráulica, cartografía SIG y ciencia de datos para proyectos de infraestructura, consultoría e investigación.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="#servicios" class="btn btn-primary" data-i18n="hero_btn_catalog">Explorar Catálogo</a>
+              <a href="https://calendar.app.google/Cm6LbxPc6eDD3Xiu9" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="hero_btn_call">Agendar Reunión Técnica</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-card" data-lightbox="assets/cases/case_mallorquin_flood.png" data-caption-es="Modelación Hidráulica 2D en HEC-RAS — Manchas de inundación en Ciénaga de Mallorquín, Colombia (Tr = 50 y 100 años)" data-caption-en="HEC-RAS 2D Hydraulic Modeling — Flood inundation maps for Ciénaga de Mallorquín, Colombia (Tr = 50 &amp; 100 yr)">
+              <div class="preview-header">
+                <span class="preview-tag" data-i18n="hero_tag">CASO DE ESTUDIO • COLOMBIA</span>
+                <span class="preview-meta">HEC-RAS 2D</span>
+              </div>
+              <img src="assets/cases/case_mallorquin_flood.png" alt="Modelación hidráulica 2D de la Ciénaga de Mallorquín, Colombia" />
+              <div class="preview-footer">
+                <div>
+                  <strong data-i18n="hero_card_title">Modelación Hidráulica 2D — Ciénaga de Mallorquín</strong>
+                  <span data-i18n="hero_card_sub">Evaluación de amenaza por inundación • Tr 50 y 100 años</span>
+                </div>
+                <span class="zoom-pill" data-i18n="view_full">Ampliar ↗</span>
+              </div>
+            </div>
+
+            <div class="hero-kpi-strip">
+              <div class="kpi-cell">
+                <span class="kpi-code">HEC-RAS 1D/2D</span>
+                <small data-i18n="kpi_1">Hidráulica e inundaciones</small>
+              </div>
+              <div class="kpi-cell">
+                <span class="kpi-code">QGIS / SIG</span>
+                <small data-i18n="kpi_2">Cartografía 300 DPI</small>
+              </div>
+              <div class="kpi-cell">
+                <span class="kpi-code">Python</span>
+                <small data-i18n="kpi_3">Automatización &amp; QA/QC</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Column Practice Pillars (WSP/Jacobs Executive Grid) -->
+        <div class="pillars-bar">
+          <div class="pillar-item">
+            <span class="pillar-num">01</span>
+            <strong data-i18n="pil1">Hidrología &amp; Hidráulica</strong>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">02</span>
+            <strong data-i18n="pil2">Geomática &amp; Cartografía SIG</strong>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">03</span>
+            <strong data-i18n="pil3">Hidroinformática &amp; Python</strong>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">04</span>
+            <strong data-i18n="pil4">Consultoría &amp; Redacción Técnica</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo de Servicios (Sin precios) -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="srv_eyebrow">CATÁLOGO DE SERVICIOS</span>
+          <h2 data-i18n="srv_title">Capacidades técnicas orientadas a resultados verificables</h2>
+          <p data-i18n="srv_sub">Cada línea de servicio se adapta a la escala, normativa y requerimientos específicos de su proyecto de ingeniería, consultoría o investigación.</p>
+        </div>
+
+        <div class="catalog-grid">
+          <article class="catalog-card">
+            <div class="cat-top">
+              <span class="cat-num">01</span>
+              <span class="cat-tag">HEC-RAS 1D/2D</span>
+            </div>
+            <h3 data-i18n="srv1_title">Modelación Hidráulica e Inundaciones</h3>
+            <p data-i18n="srv1_desc">Simulación de flujo permanente y no permanente en cauces, canales, cruces viales y llanuras de inundación para evaluación de amenaza y diseño hidráulico.</p>
+            <ul class="cat-list">
+              <li data-i18n="srv1_b1">Modelos 1D y 2D con RAS Mapper y terreno DEM/LiDAR</li>
+              <li data-i18n="srv1_b2">Mapas de profundidad, velocidad y amenaza por periodo de retorno</li>
+              <li data-i18n="srv1_b3">Evaluación de alcantarillas, puentes, canales y obras de mitigación</li>
+            </ul>
+            <div class="cat-footer">
+              <span class="cat-tools">HEC-RAS • RAS Mapper • QGIS</span>
+              <a href="#contacto" class="cat-cta" data-service="Modelación Hidráulica (HEC-RAS 1D/2D)" data-i18n="srv_cta">Solicitar alcance →</a>
+            </div>
+          </article>
+
+          <article class="catalog-card">
+            <div class="cat-top">
+              <span class="cat-num">02</span>
+              <span class="cat-tag">HEC-HMS • IDF</span>
+            </div>
+            <h3 data-i18n="srv2_title">Estudios Hidrológicos y Análisis Climático</h3>
+            <p data-i18n="srv2_desc">Caracterización morfométrica de cuencas, análisis estadístico de series hidroclimáticas y estimación de caudales de diseño para infraestructura.</p>
+            <ul class="cat-list">
+              <li data-i18n="srv2_b1">Parámetros físicos (CN, Tc, pendientes) y modelación lluvia–escorrentía</li>
+              <li data-i18n="srv2_b2">Construcción de curvas IDF, hietogramas y análisis de frecuencia</li>
+              <li data-i18n="srv2_b3">Hidrogramas de diseño para múltiples periodos de retorno (Tr)</li>
+            </ul>
+            <div class="cat-footer">
+              <span class="cat-tools">HEC-HMS • Python • IDEAM / ERA5</span>
+              <a href="#contacto" class="cat-cta" data-service="Estudios Hidrológicos (HEC-HMS / IDF)" data-i18n="srv_cta">Solicitar alcance →</a>
+            </div>
+          </article>
+
+          <article class="catalog-card">
+            <div class="cat-top">
+              <span class="cat-num">03</span>
+              <span class="cat-tag">QGIS • GEOMÁTICA</span>
+            </div>
+            <h3 data-i18n="srv3_title">Cartografía Técnica, SIG y Geomática</h3>
+            <p data-i18n="srv3_desc">Procesamiento geoespacial, delimitación de cuencas y elaboración de cartografía temática de alta precisión lista para informes técnicos y publicaciones.</p>
+            <ul class="cat-list">
+              <li data-i18n="srv3_b1">Delimitación de cuencas, red de drenaje y curvas de nivel</li>
+              <li data-i18n="srv3_b2">Análisis multitemporal satelital y dinámica de línea de costa</li>
+              <li data-i18n="srv3_b3">Mapas a 300 DPI + proyectos editables (.qgz, SHP, GeoTIFF)</li>
+            </ul>
+            <div class="cat-footer">
+              <span class="cat-tools">QGIS • GeoPandas • Rasterio</span>
+              <a href="#contacto" class="cat-cta" data-service="Cartografía Técnica y SIG (QGIS)" data-i18n="srv_cta">Solicitar alcance →</a>
+            </div>
+          </article>
+
+          <article class="catalog-card">
+            <div class="cat-top">
+              <span class="cat-num">04</span>
+              <span class="cat-tag">PYTHON • DATA</span>
+            </div>
+            <h3 data-i18n="srv4_title">Hidroinformática, Python y Analítica de Datos</h3>
+            <p data-i18n="srv4_desc">Automatización de flujos de datos ambientales e ingenieriles, control de calidad de series extensas y visualización científica de alto impacto.</p>
+            <ul class="cat-list">
+              <li data-i18n="srv4_b1">Depuración QA/QC de series de lluvia, caudal, mareas y sedimentos</li>
+              <li data-i18n="srv4_b2">Scripts reproducibles para procesamiento masivo y automatización</li>
+              <li data-i18n="srv4_b3">Gráficas científicas a 300 DPI listas para informes y revistas</li>
+            </ul>
+            <div class="cat-footer">
+              <span class="cat-tools">Python • Pandas • Matplotlib</span>
+              <a href="#contacto" class="cat-cta" data-service="Hidroinformática y Analítica en Python" data-i18n="srv_cta">Solicitar alcance →</a>
+            </div>
+          </article>
+
+          <article class="catalog-card catalog-wide">
+            <div class="cat-top">
+              <span class="cat-num">05</span>
+              <span class="cat-tag">CONSULTORÍA • ES / EN</span>
+            </div>
+            <h3 data-i18n="srv5_title">Hidrosedimentología, Consultoría y Redacción Técnica</h3>
+            <p data-i18n="srv5_desc">Soporte especializado en análisis de sedimentos y dragado, revisión técnica de entregables, síntesis de literatura científica y estructuración de informes ejecutivos en español e inglés.</p>
+            <ul class="cat-list two-cols-list">
+              <li data-i18n="srv5_b1">Análisis hidrosedimentológico, sólidos en suspensión y dinámica de dragado</li>
+              <li data-i18n="srv5_b2">Estructuración de memorias técnicas, informes de consultoría y artículos</li>
+              <li data-i18n="srv5_b3">Búsqueda y síntesis de información secundaria con rigor bibliográfico</li>
+              <li data-i18n="srv5_b4">Control de calidad (QA/QC) y estandarización de entregables</li>
+            </ul>
+            <div class="cat-footer">
+              <span class="cat-tools">Technical Writing • QA/QC • EN / ES</span>
+              <a href="#contacto" class="cat-cta" data-service="Hidrosedimentología, Consultoría y Redacción Técnica" data-i18n="srv_cta">Solicitar alcance →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metodología (4 etapas ejecutivas) -->
+    <section class="section section-tint" id="metodologia">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="met_eyebrow">ENFOQUE METODOLÓGICO</span>
+          <h2 data-i18n="met_title">Flujo de trabajo trazable de principio a fin</h2>
+        </div>
+
+        <div class="method-grid">
+          <div class="method-step">
+            <span class="step-idx">01</span>
+            <h3 data-i18n="m1_t">Diagnóstico e Insumos</h3>
+            <p data-i18n="m1_d">Revisión de topografía, series hidroclimáticas, cartografía base y criterios normativos del proyecto.</p>
+          </div>
+          <div class="method-step">
+            <span class="step-idx">02</span>
+            <h3 data-i18n="m2_t">Modelación y Procesamiento</h3>
+            <p data-i18n="m2_d">Construcción de modelos numéricos y scripts reproducibles en HEC-RAS, HEC-HMS, QGIS y Python.</p>
+          </div>
+          <div class="method-step">
+            <span class="step-idx">03</span>
+            <h3 data-i18n="m3_t">Control de Calidad (QA/QC)</h3>
+            <p data-i18n="m3_d">Validación de consistencia hidráulica, balance de masa, sistemas de referencia y verificación técnica.</p>
+          </div>
+          <div class="method-step">
+            <span class="step-idx">04</span>
+            <h3 data-i18n="m4_t">Entregables Documentados</h3>
+            <p data-i18n="m4_d">Entrega ordenada de modelos nativos, capas vectoriales/raster, cartografía 300 DPI e informe técnico.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Casos de Estudio (Láminas técnicas limpias + Lightbox) -->
+    <section class="section" id="casos">
+      <div class="container">
+        <div class="section-head row-head">
+          <div>
+            <span class="section-eyebrow" data-i18n="case_eyebrow">CASOS DE ESTUDIO</span>
+            <h2 data-i18n="case_title">Aplicaciones reales en recursos hídricos, costas y datos</h2>
+            <p data-i18n="case_sub">Seleccione cualquier lámina técnica para inspeccionar el detalle completo.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filtrar casos de estudio">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="flt_all">Todos</button>
+            <button type="button" class="filter-btn" data-filter="hydraulics" data-i18n="flt_hyd">Hidráulica</button>
+            <button type="button" class="filter-btn" data-filter="gis" data-i18n="flt_gis">SIG y Costas</button>
+            <button type="button" class="filter-btn" data-filter="hydrology" data-i18n="flt_hydro">Hidrología</button>
+            <button type="button" class="filter-btn" data-filter="python" data-i18n="flt_py">Datos &amp; Python</button>
+          </div>
+        </div>
+
+        <div class="cases-grid" id="casesGrid">
+          <figure class="case-card" data-category="hydraulics" data-lightbox="assets/cases/case_mallorquin_flood.png" data-caption-es="Manchas de Inundación 2D (HEC-RAS) — Ciénaga de Mallorquín, Barranquilla, Colombia (Tr = 50 y 100 años)." data-caption-en="2D Flood Inundation Mapping (HEC-RAS) — Ciénaga de Mallorquín, Barranquilla, Colombia (Tr = 50 &amp; 100 yr).">
+            <img src="assets/cases/case_mallorquin_flood.png" alt="Manchas de inundación 2D en Ciénaga de Mallorquín" loading="lazy" />
+            <figcaption>
+              <span class="case-meta">HEC-RAS 2D • BARRANQUILLA</span>
+              <strong data-i18n="c1_t">Manchas de Inundación 2D — Ciénaga de Mallorquín</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="case-card" data-category="gis" data-lightbox="assets/cases/case_bocas_erosion.png" data-caption-es="Dinámica Costera: Erosión y Sedimentación — Bocas de Ceniza y Ciénaga de Mallorquín, Atlántico, Colombia." data-caption-en="Coastal Dynamics: Erosion &amp; Sedimentation — Bocas de Ceniza &amp; Ciénaga de Mallorquín, Colombia.">
+            <img src="assets/cases/case_bocas_erosion.png" alt="Mapa satelital de erosión y sedimentación en Bocas de Ceniza" loading="lazy" />
+            <figcaption>
+              <span class="case-meta">SIG SATELITAL • BOCAS DE CENIZA</span>
+              <strong data-i18n="c2_t">Erosión y Sedimentación Costera</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="case-card" data-category="gis" data-lightbox="assets/cases/case_magdalena_basin.png" data-caption-es="Cartografía Temática Regional — Subcuencas del sistema Magdalena–Cauca, Colombia (QGIS)." data-caption-en="Regional Thematic Cartography — Magdalena–Cauca Basin sub-basins, Colombia (QGIS).">
+            <img src="assets/cases/case_magdalena_basin.png" alt="Mapa de subcuencas de la cuenca Magdalena-Cauca" loading="lazy" />
+            <figcaption>
+              <span class="case-meta">QGIS • ESCALA REGIONAL</span>
+              <strong data-i18n="c3_t">Macrocuenca Magdalena–Cauca</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="case-card" data-category="hydrology" data-lightbox="assets/cases/case_hechms_model.png" data-caption-es="Modelación Hidrológica Lluvia–Escorrentía en HEC-HMS y caudales pico por periodo de retorno — Cuenca Mallorquín." data-caption-en="HEC-HMS Rainfall–Runoff Modeling and peak discharges across return periods — Mallorquín Watershed.">
+            <img src="assets/cases/case_hechms_model.png" alt="Esquema HEC-HMS y tabla de caudales pico" loading="lazy" />
+            <figcaption>
+              <span class="case-meta">HEC-HMS • CAUDALES PICO</span>
+              <strong data-i18n="c4_t">Modelación Lluvia–Escorrentía</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="case-card" data-category="gis" data-lightbox="assets/cases/case_mallorquin_dem.png" data-caption-es="Procesamiento de Modelo Digital de Elevación (DEM) y curvas de nivel — Cuenca Ciénaga de Mallorquín." data-caption-en="Digital Elevation Model (DEM) processing and contour mapping — Mallorquín Watershed.">
+            <img src="assets/cases/case_mallorquin_dem.png" alt="Mapa de elevaciones y curvas de nivel DEM" loading="lazy" />
+            <figcaption>
+              <span class="case-meta">DEM / CURVAS DE NIVEL • QGIS</span>
+              <strong data-i18n="c5_t">Análisis Topográfico y Elevaciones</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="case-card" data-category="python" data-lightbox="assets/cases/case_python_analytics.png" data-caption-es="Flujo de Analítica en Python: validación de series temporales, ajuste de curvas IDF y matriz de correlación a 300 DPI." data-caption-en="Python Analytics Pipeline: time-series validation, IDF curves fitting, and correlation matrix at 300 DPI.">
+            <img src="assets/cases/case_python_analytics.png" alt="Gráficas científicas y análisis estadístico en Python" loading="lazy" />
+            <figcaption>
+              <span class="case-meta">PYTHON • MATPLOTLIB / PANDAS</span>
+              <strong data-i18n="c6_t">Analítica de Series y Curvas IDF</strong>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre el Especialista -->
+    <section class="section section-tint" id="especialista">
+      <div class="container">
+        <div class="specialist-grid">
+          <div class="specialist-main">
+            <span class="section-eyebrow" data-i18n="esp_eyebrow">ESPECIALISTA PRINCIPAL</span>
+            <h2>Juan Tello Plata</h2>
+            <p class="specialist-role" data-i18n="esp_role">Ingeniero Civil • Especialista en Recursos Hídricos</p>
+            <p class="specialist-bio" data-i18n="esp_bio">
+              Lidero YUMA como práctica técnica especializada en la intersección entre la ingeniería de recursos hídricos, la geomática y la ciencia de datos. Combino rigor investigativo con experiencia práctica en modelación numérica, monitoreo hidrosedimentológico en campo y automatización en Python para entregar resultados claros, auditables y listos para toma de decisiones.
+            </p>
+
+            <div class="exp-list">
+              <div class="exp-row">
+                <span class="exp-period">2026 — Presente</span>
+                <div>
+                  <strong data-i18n="exp1_t">Ingeniero de Proyecto — Investigación en Recursos Hídricos</strong>
+                  <span data-i18n="exp1_o">Universidad del Norte • Producción científica, SIG avanzado, modelación hidráulica y automatización en Python</span>
+                </div>
+              </div>
+              <div class="exp-row">
+                <span class="exp-period">May — Oct 2026</span>
+                <div>
+                  <strong data-i18n="exp2_t">Consultor en Monitoreo Hidrosedimentológico</strong>
+                  <span data-i18n="exp2_o">Universidad del Norte • Campañas de campo, sólidos en suspensión, hidrodinámica, sedimentos/dragado e informes</span>
+                </div>
+              </div>
+              <div class="exp-row">
+                <span class="exp-period">Jun — Dic 2025</span>
+                <div>
+                  <strong data-i18n="exp3_t">Practicante de Ingeniería Civil — Hidrología e Hidráulica</strong>
+                  <span data-i18n="exp3_o">Sisco Ingeniería • Modelación en HEC-RAS y HEC-HMS, clima marítimo/fluvial, SIG, planos CAD y control QA/QC</span>
+                </div>
+              </div>
+              <div class="exp-row">
+                <span class="exp-period">Oct — Dic 2024</span>
+                <div>
+                  <strong data-i18n="exp4_t">Dibujante de Diseño y Apoyo en Cartografía</strong>
+                  <span data-i18n="exp4_o">Universidad del Norte • Planos de ingeniería, cartografía SIG y soporte a modelación matemática</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="cred-panel">
+            <div class="cred-box">
+              <span class="cred-label" data-i18n="cred_edu">FORMACIÓN ACADÉMICA</span>
+              <div class="cred-item">
+                <strong data-i18n="edu_msc">Maestría en Ingeniería Civil — Recursos Hídricos</strong>
+                <small data-i18n="edu_msc_o">Universidad del Norte • Formación de posgrado</small>
+              </div>
+              <div class="cred-sep"></div>
+              <div class="cred-item">
+                <strong data-i18n="edu_bsc">Ingeniería Civil</strong>
+                <small>Universidad del Norte • Barranquilla, Colombia</small>
+              </div>
+            </div>
+
+            <div class="cred-box">
+              <span class="cred-label" data-i18n="cred_cert">CERTIFICACIÓN &amp; STACK</span>
+              <div class="cred-item">
+                <strong>Python for Data Science, AI &amp; Development</strong>
+                <small data-i18n="cert_sub">Hidroinformática, visualización y automatización</small>
+              </div>
+              <div class="tool-pills">
+                <span>HEC-RAS</span>
+                <span>HEC-HMS</span>
+                <span>QGIS</span>
+                <span>Python</span>
+                <span>Civil 3D</span>
+                <span>GeoPandas</span>
+              </div>
+            </div>
+
+            <div class="cred-box">
+              <span class="cred-label" data-i18n="cred_lang">IDIOMAS DE TRABAJO</span>
+              <div class="lang-pair">
+                <span data-i18n="lang_es">Español</span>
+                <strong data-i18n="lang_nat">Nativo</strong>
+              </div>
+              <div class="lang-pair">
+                <span data-i18n="lang_en">Inglés</span>
+                <strong data-i18n="lang_flu">Fluido (técnico y ejecutivo)</strong>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto & Solicitud de Propuesta -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="contact-shell">
+          <div class="contact-navy">
+            <img src="assets/yuma-logo-dark.png" alt="YUMA Water &amp; Data" class="contact-logo" />
+            <h2 data-i18n="cnt_title">Conversemos sobre su proyecto</h2>
+            <p data-i18n="cnt_sub">
+              Comparta el alcance técnico, ubicación o datos disponibles para preparar una propuesta de trabajo clara y ajustada a sus tiempos.
+            </p>
+
+            <div class="contact-channels">
+              <a href="https://calendar.app.google/Cm6LbxPc6eDD3Xiu9" target="_blank" rel="noopener noreferrer" class="channel-btn">
+                <span data-i18n="cnt_cal">Agendar Reunión Técnica</span>
+                <span>↗</span>
+              </a>
+              <button type="button" class="channel-btn" id="copyEmailBtn" data-email="ingejftello@gmail.com">
+                <span id="copyEmailLabel">ingejftello@gmail.com</span>
+                <span class="mono-sm" id="copyEmailHint" data-i18n="cnt_copy">Copiar</span>
+              </button>
+              <a href="https://www.linkedin.com/in/juan-tello-plata-civilengineer" target="_blank" rel="noopener noreferrer" class="channel-btn">
+                <span>LinkedIn — Juan Tello Plata</span>
+                <span>↗</span>
+              </a>
+            </div>
+
+            <div class="contact-secondary">
+              <span data-i18n="cnt_ext">Contratación mediante plataforma externa:</span>
+              <a href="https://www.fiverr.com/aec_juanfet" target="_blank" rel="noopener noreferrer">Fiverr (@aec_juanfet) ↗</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="proposalForm">
+            <h3 data-i18n="frm_title">Solicitud de Alcance Técnico</h3>
+            <p class="frm-sub" data-i18n="frm_sub">Complete los campos para generar el correo estructurado con su requerimiento.</p>
+
+            <div class="field-row">
+              <label>
+                <span data-i18n="frm_name">Nombre completo</span>
+                <input type="text" id="fName" required placeholder="Ej. Carolina Mendoza" />
+              </label>
+              <label>
+                <span data-i18n="frm_org">Organización / Empresa</span>
+                <input type="text" id="fOrg" placeholder="Ej. Consultora / Universidad" />
+              </label>
+            </div>
+
+            <label>
+              <span data-i18n="frm_service">Línea de servicio</span>
+              <select id="serviceSelect">
+                <option value="Modelación Hidráulica (HEC-RAS 1D/2D)" data-i18n="opt_1">01 — Modelación Hidráulica (HEC-RAS 1D/2D)</option>
+                <option value="Estudios Hidrológicos (HEC-HMS / IDF)" data-i18n="opt_2">02 — Estudios Hidrológicos (HEC-HMS / IDF)</option>
+                <option value="Cartografía Técnica y SIG (QGIS)" data-i18n="opt_3">03 — Cartografía Técnica y SIG (QGIS)</option>
+                <option value="Hidroinformática y Analítica en Python" data-i18n="opt_4">04 — Hidroinformática y Analítica en Python</option>
+                <option value="Hidrosedimentología, Consultoría y Redacción Técnica" data-i18n="opt_5">05 — Hidrosedimentología, Consultoría y Redacción Técnica</option>
+              </select>
+            </label>
+
+            <label>
+              <span data-i18n="frm_msg">Descripción del proyecto o requerimiento</span>
+              <textarea id="fMsg" rows="4" required placeholder="Ubicación del área de estudio, datos disponibles y entregables esperados..."></textarea>
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-full" data-i18n="frm_submit">Enviar Solicitud por Correo →</button>
+
+            <div class="form-feedback" id="formFeedback" hidden>
+              <p id="formFeedbackText"></p>
+              <button type="button" class="btn btn-secondary btn-sm" id="copyInquiryBtn" data-i18n="frm_copy_btn">Copiar resumen de consulta</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 <strong>YUMA by Juan Tello</strong> — Barranquilla, Colombia</span>
+      <div class="footer-links">
+        <a href="#servicios" data-i18n="nav_services">Servicios</a>
+        <a href="#casos" data-i18n="nav_cases">Casos de Estudio</a>
+        <a href="#especialista" data-i18n="nav_specialist">Especialista</a>
+        <a href="https://www.linkedin.com/in/juan-tello-plata-civilengineer" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Vista ampliada">
+    <div class="lightbox-backdrop" id="lightboxCloseBg"></div>
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar vista ampliada">&times;</button>
+      <img src="" alt="" id="lightboxImg" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
