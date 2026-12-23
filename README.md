@@ -1,19 +1,19 @@
 # YUMA by Juan Tello
 
-**Ingeniería en Recursos Hídricos, Modelación Numérica y Analítica Geoespacial**
+**Diseño de Drenajes, Modelación Hidráulica, Cartografía SIG y Análisis de Datos**
 
 🌐 **Sitio web y catálogo de servicios:** [jftello-aec.github.io/YUMA-water](https://jftello-aec.github.io/YUMA-water/)
 
 ---
 
-**YUMA** es la práctica técnica especializada liderada por **Juan Tello Plata** (Ingeniero Civil, Especialista en Recursos Hídricos), orientada a entregar soluciones reproducibles, auditables y listas para toma de decisiones en proyectos de infraestructura, consultoría ambiental e investigación aplicada.
+**YUMA** es la práctica técnica liderada por **Juan Tello Plata** (Ingeniero Civil, Especialista en Recursos Hídricos), orientada a brindar asistencia técnica, modelación y entregables listos para proyectos de infraestructura, urbanismo y consultoría.
 
 ### Líneas de Servicio
-- **Modelación Hidráulica e Inundaciones (1D/2D):** Simulación en HEC-RAS, mapas de profundidad y velocidad, y evaluación de obras hidráulicas.
-- **Estudios Hidrológicos y Análisis Climático:** Modelación lluvia–escorrentía en HEC-HMS, curvas IDF e hidrogramas de diseño.
-- **Cartografía Técnica, SIG y Geomática:** Delimitación de cuencas, procesamiento DEM, análisis costero multitemporal y mapas a 300 DPI en QGIS.
-- **Hidroinformática, Python y Analítica de Datos:** Depuración QA/QC de series hidroclimáticas, automatización de flujos y visualización científica.
-- **Hidrosedimentología, Consultoría y Redacción Técnica:** Análisis de sedimentos y dragado, revisión técnica e informes ejecutivos y científicos (ES / EN).
+- **Modelación Hidráulica y Diseño de Drenajes:** Diseño de drenaje pluvial, canales, cunetas, alcantarillas y modelación 1D/2D en HEC-RAS y Civil 3D.
+- **Estudios Hidrológicos y Caudales de Diseño:** Delimitación de cuencas, modelos HEC-HMS, curvas IDF e hidrogramas de diseño.
+- **Cartografía Técnica, SIG y Procesamiento DEM:** Mapas temáticos (300 DPI), curvas de nivel, análisis satelital y proyectos editables en QGIS.
+- **Análisis de Datos, Automatización y Gráficas:** Depuración QA/QC de bases de datos, scripts en Python/Excel y visualización técnica.
+- **Asistencia Técnica, Memorias e Informes de Ingeniería:** Apoyo técnico externo, revisión de modelos y planos, análisis de sedimentos/dragado y memorias ejecutivas (ES / EN).
 
 ---
 
