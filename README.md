@@ -9,10 +9,10 @@
 **YUMA** es la práctica técnica liderada por **Juan Tello Plata** (Ingeniero Civil, Especialista en Recursos Hídricos), orientada a brindar asistencia técnica, modelación y entregables listos para proyectos de infraestructura, urbanismo y consultoría.
 
 ### Líneas de Servicio
-- **Modelación Hidráulica y Diseño de Drenajes:** Diseño de drenaje pluvial, canales, cunetas, alcantarillas y modelación 1D/2D en HEC-RAS y Civil 3D.
-- **Estudios Hidrológicos y Caudales de Diseño:** Delimitación de cuencas, modelos HEC-HMS, curvas IDF e hidrogramas de diseño.
-- **Cartografía Técnica, SIG y Procesamiento DEM:** Mapas temáticos (300 DPI), curvas de nivel, análisis satelital y proyectos editables en QGIS.
-- **Análisis de Datos, Automatización y Gráficas:** Depuración QA/QC de bases de datos, scripts en Python/Excel y visualización técnica.
+- **Modelación Hidráulica y Diseño de Drenajes:** Diseño de drenaje pluvial, canales, cunetas, alcantarillas y simulaciones en HEC-RAS y Civil 3D.
+- **Estudios Hidrológicos y Caudales de Diseño:** Delimitación de cuencas, modelos HEC-HMS, curvas de lluvia extrema (IDF) y caudales de diseño.
+- **Mapas Técnicos, SIG y Análisis de Terreno:** Mapas en alta calidad, curvas de nivel, imágenes satelitales y archivos editables en QGIS.
+- **Análisis de Datos, Automatización y Gráficas:** Limpieza y revisión de calidad de bases de datos, automatización en Python/Excel y gráficas ejecutivas.
 - **Asistencia Técnica, Memorias e Informes de Ingeniería:** Apoyo técnico externo, revisión de modelos y planos, análisis de sedimentos/dragado y memorias ejecutivas (ES / EN).
 
 ---
